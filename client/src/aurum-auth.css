@@ -1,0 +1,261 @@
+.aurum-page {
+  --gold: #e3b862;
+  --muted: #cec3b1;
+  --gold-gradient: linear-gradient(105deg, #b97827, #ffe5a0 46%, #d59a42);
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  min-height: 100svh;
+  background: #0a0908;
+  color: #fff8ee;
+  color-scheme: dark;
+}
+
+.aurum-artwork {
+  position: relative;
+  overflow: hidden;
+  container-type: size;
+  background: #080706;
+}
+
+.aurum-scene {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: max(100cqw, 89.84375cqh);
+  aspect-ratio: 920 / 1024;
+  transform: translateY(-50%);
+  overflow: hidden;
+}
+
+.aurum-scene img {
+  display: block;
+  width: calc(100% * 1536 / 920);
+  max-width: none;
+}
+
+.aurum-logo {
+  display: none;
+}
+
+.aurum-main {
+  display: grid;
+  align-items: center;
+  padding: clamp(22px, 3vw, 56px) clamp(18px, 2.4vw, 42px);
+  background: radial-gradient(ellipse at 12% 0%, #21170d, transparent 65%);
+}
+
+.aurum-auth {
+  width: 100%;
+  max-width: 590px;
+  margin: 0 auto;
+  padding: clamp(24px, 2.9vw, 46px);
+  border: 2px solid transparent;
+  border-radius: 24px;
+  background:
+    linear-gradient(155deg, #16120e, #0b0a09 55%) padding-box,
+    var(--gold-gradient) border-box;
+}
+
+.aurum-auth h1,
+.aurum-auth h2 {
+  margin: 0 0 12px;
+  color: #fff8ee;
+  font: 600 clamp(33px, 3.9vw, 60px) / 1.08 Georgia, serif;
+  letter-spacing: -.035em;
+  text-align: center;
+}
+
+.aurum-auth h2 {
+  font-size: clamp(30px, 3vw, 46px);
+}
+
+.aurum-auth .subtitle {
+  margin: 0 0 30px;
+  color: var(--muted);
+  font-size: 15px;
+  text-align: center;
+}
+
+.aurum-auth label {
+  margin-top: 17px;
+  color: #f2e6d4;
+  font-size: 14px;
+}
+
+.aurum-auth input {
+  min-height: 52px;
+  padding: 14px 15px;
+  border: 1px solid #ad7939;
+  border-radius: 10px;
+  background: #0a0908;
+  color: #fff8ee;
+  font-size: 16px;
+}
+
+.aurum-auth input::placeholder {
+  color: #a99e8f;
+}
+
+.aurum-auth input:focus {
+  border-color: #ffd581;
+  box-shadow: 0 0 0 2px #ffd58145;
+}
+
+.aurum-auth .password input {
+  padding-right: 72px;
+}
+
+.aurum-auth button:focus-visible {
+  outline-color: #ffd581;
+}
+
+.aurum-auth .password button,
+.aurum-auth .forgot-password button,
+.aurum-auth .recovery-back,
+.aurum-auth .code-actions button {
+  color: #efc875;
+  font-size: 14px;
+}
+
+.aurum-auth .password button {
+  padding: 0 6px;
+}
+
+.aurum-auth .forgot-password button,
+.aurum-auth .recovery-back,
+.aurum-auth .code-actions button {
+  padding: 8px 0;
+}
+
+.aurum-auth .primary,
+.aurum-secondary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 54px;
+  padding: 11px 14px;
+  border: 1px solid #c7924e;
+  border-radius: 10px;
+}
+
+.aurum-auth .primary {
+  margin-top: 20px;
+  background: var(--gold-gradient);
+  color: #181005;
+  font: 700 clamp(19px, 2vw, 27px) / 1.2 Georgia, serif;
+}
+
+.aurum-auth .primary:hover {
+  filter: brightness(1.1);
+  background: var(--gold-gradient);
+}
+
+.aurum-secondary {
+  margin-top: 20px;
+  background: transparent;
+  color: #fff3df;
+  font-size: 15px;
+}
+
+.aurum-secondary:hover {
+  background: #bd8c3024;
+}
+
+.aurum-company {
+  margin: 25px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.aurum-auth .steps {
+  margin-bottom: 20px;
+}
+
+.aurum-auth .step {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.aurum-auth .step b {
+  background: #2d2318;
+  color: #f1dbc0;
+}
+
+.aurum-auth .step.current,
+.aurum-auth .step.current b {
+  color: #ffdc90;
+}
+
+.aurum-auth .step.current b {
+  background: #503516;
+}
+
+.aurum-auth .secure {
+  border-color: #70512b;
+}
+
+.aurum-auth .step-line {
+  background: #70512b;
+}
+
+.aurum-auth .hint,
+.aurum-auth .secure {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.aurum-auth .welcome-icon {
+  display: none;
+}
+
+.aurum-auth .error,
+.aurum-auth .notice {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 800px) {
+  .aurum-page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .aurum-artwork {
+    display: grid;
+    justify-items: center;
+    padding: 18px 12px 0;
+    container-type: normal;
+  }
+
+  .aurum-scene {
+    display: none;
+  }
+
+  .aurum-logo {
+    position: relative;
+    display: block;
+    width: min(230px, 70vw);
+    aspect-ratio: 366 / 220;
+    overflow: hidden;
+    mask-image:
+      linear-gradient(to right, transparent, #000 3%, #000 97%, transparent),
+      linear-gradient(to bottom, transparent, #000 3%, #000 97%, transparent);
+    mask-composite: intersect;
+  }
+
+  .aurum-logo img {
+    position: absolute;
+    width: calc(100% * 1536 / 366);
+    max-width: none;
+    left: calc(-100% * 464 / 366);
+    top: calc(-100% * 122 / 220);
+  }
+
+  .aurum-main {
+    align-items: start;
+    padding-top: 12px;
+    background: #080706;
+  }
+}
