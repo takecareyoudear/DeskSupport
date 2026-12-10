@@ -7,6 +7,7 @@ import Payables from './Payables';
 import Tickets from './Tickets';
 import WorkspaceDrawer from './WorkspaceDrawer';
 import CompanyProfile from './CompanyProfile';
+import './aurum-workspace.css';
 
 const API=import.meta.env.DEV?(import.meta.env.VITE_API_URL||''):'';
 const menus = [

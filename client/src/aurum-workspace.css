@@ -1,0 +1,173 @@
+.launcher {
+  --aurum-ink: #0a0908;
+  --aurum-text: #fff8ee;
+  --aurum-muted: #cec3b1;
+  --aurum-gold: #efc875;
+  --aurum-line: #d59a4252;
+  --aurum-gradient: linear-gradient(105deg, #d59a42, #ffe5a0 48%, #e3b862);
+  --aurum-dark-panel: linear-gradient(145deg, #241a10, #15110e 60%, #100d0b);
+  --aurum-paper: #fffaf1;
+  --aurum-paper-raised: #f7eddd;
+  --aurum-paper-line: #ded0ba;
+  --aurum-paper-text: #35271d;
+  --aurum-paper-muted: #665342;
+  --aurum-selected: #f4e3bd;
+  --aurum-focus: #94601f;
+  color: var(--aurum-text);
+  background:
+    radial-gradient(ellipse at 12% 0%, #553616 0, transparent 48rem),
+    radial-gradient(ellipse at 94% 100%, #352110 0, transparent 46rem),
+    var(--aurum-ink);
+}
+
+.launcher .launcher-shell {
+  border-color: var(--aurum-line);
+  background:
+    radial-gradient(ellipse at 48% 0%, #67441b60, transparent 38rem),
+    linear-gradient(155deg, #1c150f, #0e0c0a 72%);
+  box-shadow: inset 0 1px #ffe5a012, 0 24px 72px #0007;
+}
+
+.launcher .launcher-header {
+  border-color: var(--aurum-line);
+  background: #0a090891;
+}
+
+.launcher .launcher-brand { color: var(--aurum-text); }
+
+.launcher :is(.launcher-brand small, .online-status, .launcher-intro p, .apps-heading > span, .empty-search, .launcher-footer) {
+  color: var(--aurum-muted);
+}
+
+.launcher :is(.launcher-eyebrow, .launcher-intro h1 span, .apps-heading h2) {
+  color: var(--aurum-gold);
+}
+
+.launcher .launcher-intro h1 {
+  font-family: Georgia, serif;
+}
+
+.launcher .launcher-search {
+  border-color: var(--aurum-line);
+  background: #17120e;
+}
+
+.launcher .launcher-search :is(svg, button),
+.launcher .launcher-search input::placeholder { color: var(--aurum-muted); }
+.launcher .launcher-search input { color: var(--aurum-text); }
+.launcher .launcher-search:focus-within { outline-color: var(--aurum-gold); }
+.launcher .launcher-error { color: #ffa89e; }
+
+.launcher .app-tile {
+  border-color: #dcb473;
+  background: linear-gradient(150deg, var(--aurum-paper), #eee0cb);
+  box-shadow: inset 0 1px #fff, 0 8px 24px #0004;
+}
+
+.launcher .app-tile:hover {
+  border-color: #ffe5a0;
+  box-shadow: inset 0 1px #fff, 0 12px 28px #0006;
+}
+
+.launcher .app-name { color: var(--aurum-paper-text); }
+.launcher .app-description { color: var(--aurum-paper-muted); }
+.launcher .launcher-dock {
+  border-color: #dcb473;
+  background: linear-gradient(145deg, var(--aurum-paper), #eee0cb);
+  box-shadow: inset 0 1px #fff, 0 10px 25px #0004;
+}
+.launcher .launcher-dock button:hover { background: var(--aurum-selected); }
+.launcher .launcher-dock .dock-active { background: #f6ead5; }
+
+.launcher .settings-main { background: transparent; color: var(--aurum-text); }
+.launcher .settings-heading {
+  border: 1px solid var(--aurum-line);
+  background: var(--aurum-dark-panel);
+  box-shadow: 0 12px 30px #0004;
+}
+.launcher .settings-heading h1 { font-family: Georgia, serif; font-weight: 600; }
+.launcher .settings-heading p { color: var(--aurum-muted); }
+.launcher .settings-heading strong { border-color: var(--aurum-line); background: #e3b86217; }
+
+.launcher :is(.settings-panel, .settings-nav, .ticket-panel, .app-modal) {
+  border-color: var(--aurum-paper-line);
+  background: var(--aurum-paper);
+  color: var(--aurum-paper-text);
+}
+.launcher .settings-panel { border-top-color: #b97827; }
+.launcher :is(.settings-panel h2, .user-form-title, .settings-panel label, .settings-table) { color: var(--aurum-paper-text); }
+.launcher :is(.settings-muted, .settings-nav-title, .role-help, .asset-details dt, .company-profile-details dt, .app-modal p) {
+  color: var(--aurum-paper-muted);
+}
+
+.launcher :is(.master-form, .user-form, .settings-empty, .company-profile-details > div, .menu-permissions,
+  .ticket-form-section, .ticket-details, .ticket-thread, .ticket-report-table th) {
+  border-color: var(--aurum-paper-line);
+  background: var(--aurum-paper-raised);
+}
+.launcher :is(.settings-empty, .company-profile-details dd, .asset-fieldset legend, .menu-permissions legend,
+  .ticket-form-section > legend, .ticket-details dt, .ticket-thread time, .ticket-report-note, .ticket-report-cards small) {
+  color: var(--aurum-paper-muted);
+}
+.launcher :is(.settings-table-wrap, .settings-table th, .settings-table td, .asset-fieldset, .permission-tree > li,
+  .permission-tree ul, .ticket-report-table th, .ticket-report-table td) { border-color: var(--aurum-paper-line); }
+.launcher .settings-table th { background: var(--aurum-paper-raised); color: var(--aurum-paper-text); }
+.launcher .settings-table tbody tr:nth-child(even) { background: #fbf3e5; }
+.launcher .settings-table tbody tr:hover { background: var(--aurum-paper-raised); }
+.launcher :is(.settings-panel input, .settings-panel select, .asset-notes textarea, .ticket-form :is(input, select, textarea),
+  .ticket-compose textarea, .ticket-report-filters select) { border-color: #b8a48b; color: var(--aurum-paper-text); }
+.launcher .settings-panel input[readonly] { background: var(--aurum-paper-raised); }
+.launcher :is(.permission-label input, .ticket-priority-control input) { accent-color: var(--aurum-focus); }
+
+.launcher :is(.settings-nav button, .master-tabs button, .settings-button:not(.danger), .tickets-workspace button, .app-modal button) {
+  border-color: var(--aurum-paper-line);
+  background: #fffdf8;
+  color: var(--aurum-paper-text);
+}
+.launcher :is(.settings-nav button[aria-current], .master-tabs button[aria-pressed=true], .ticket-tabs button[aria-pressed=true],
+  .ticket-date-shortcuts button[aria-pressed=true], .ticket-report-cards button[aria-pressed=true]) {
+  border-color: #b78745;
+  background: var(--aurum-selected);
+  color: var(--aurum-paper-text);
+  box-shadow: inset 0 -2px #95641f;
+}
+.launcher :is(.settings-nav button:not([aria-current]), .settings-button:not(.primary-action):not(.danger)):hover {
+  border-color: #b78745;
+  background: var(--aurum-paper-raised);
+}
+.launcher :is(.settings-button.primary-action:not(.danger), .tickets-workspace button.ticket-primary) {
+  border-color: #b78745;
+  background: var(--aurum-gradient);
+  color: #241609;
+  box-shadow: none;
+}
+.launcher .settings-button.primary-action:not(.danger):hover { background: #f4ce83; }
+.launcher .tickets-workspace > .ticket-back { background: transparent; color: var(--aurum-gold); }
+.launcher .ticket-panel .ticket-back { background: transparent; color: #79501f; }
+.launcher .ticket-report-table button { background: transparent; color: #79501f; }
+.launcher .ticket-thread li.ticket-mine { background: var(--aurum-selected); }
+.launcher .ticket-thread li.ticket-event { background: #ecdfca; }
+
+.launcher .app-modal-backdrop,
+.launcher .workspace-drawer::backdrop { background: #0a0908aa; }
+.launcher .workspace-drawer {
+  border-color: var(--aurum-line);
+  background: var(--aurum-dark-panel);
+  color: var(--aurum-text);
+  box-shadow: 15px 0 60px #0007;
+}
+.launcher .drawer-heading { border-color: var(--aurum-line); }
+.launcher :is(.drawer-eyebrow, .drawer-footer strong) { color: var(--aurum-gold); }
+.launcher .drawer-footer { color: var(--aurum-muted); }
+.launcher :is(.drawer-toggle, .drawer-close, .drawer-nav button) {
+  border-color: var(--aurum-line);
+  background: #241a10;
+  color: var(--aurum-text);
+}
+.launcher :is(.drawer-toggle, .drawer-close, .drawer-nav button):hover { background: #382714; }
+.launcher .drawer-nav :is(svg, button > span) { color: var(--aurum-gold); }
+
+.launcher :is(button, a):focus-visible { outline-color: var(--aurum-gold); }
+.launcher :is(.settings-nav, .settings-panel, .ticket-panel, .app-modal, .launcher-dock) :focus-visible {
+  outline-color: var(--aurum-focus);
+}
